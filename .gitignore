@@ -1,0 +1,9 @@
+venv# Ignore everything by default
+*
+
+# But don't ignore .gitignore itself
+!.gitignore
+
+# Don't ignore the FOLDER NUMPY directory and its contents
+!FOLDER NUMPY/
+!FOLDER NUMPY/**
