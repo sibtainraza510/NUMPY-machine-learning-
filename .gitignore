@@ -7,3 +7,5 @@ venv# Ignore everything by default
 # Don't ignore the FOLDER NUMPY directory and its contents
 !FOLDER NUMPY/
 !FOLDER NUMPY/**
+!FOLDER PANDAS/
+!FOLDER PANDAS/**
