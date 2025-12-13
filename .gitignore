@@ -9,3 +9,6 @@ venv# Ignore everything by default
 !FOLDER NUMPY/**
 !FOLDER PANDAS/
 !FOLDER PANDAS/**
+!FOLDER MATPLOTLIB/
+!FOLDER MATPLOTLIB/**
+!learning.py
